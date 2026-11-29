@@ -4,14 +4,21 @@ Official curated wallpaper repository for [SnapyLane](https://github.com/snapywm
 
 Designed with Hyprland & Unixporn aesthetics in mind: anime (Makoto Shinkai & Studio Ghibli), cyberpunk, Nord, Catppuccin, minimal landscapes, and pixel art in Full HD & 4K.
 
+## ⭐ Default Active Wallpaper
+- **Title:** Snapy Hyprland Anime (Default)
+- **File:** [`anime/snapy-default-hypr.jpg`](anime/snapy-default-hypr.jpg)
+- **Resolution:** 2048x1152
+- **CDN:** `https://raw.githubusercontent.com/snapywm/wallpapers/main/anime/snapy-default-hypr.jpg`
+
 ## 📦 Collection Overview
 
-- **Total Wallpapers:** 26
+- **Total Wallpapers:** 27
 - **Palettes / Themes:** Anime, Cyberpunk, Nord, Catppuccin, Minimal Landscapes, Pixel Art
 - **Manifest:** [`manifest.json`](manifest.json) with SHA-256 hashes & dimensions for seamless in-app streaming or offline syncing.
 
 | ID | Title | Category | Resolution | Size | Preview |
 |---|---|---|---|---|---|
+| `snapy-default-hypr` | **Snapy Hyprland Anime (Default)** ⭐ *(Default)* | `anime` | 2048x1152 | 254 KB | [View](anime/snapy-default-hypr.jpg) |
 | `shinkai-your-name` | **Your Name (Kimi no Na wa)** | `anime` | 1920x1080 | 680 KB | [View](anime/shinkai-your-name.jpg) |
 | `shinkai-weathering-with-you` | **Weathering With You** | `anime` | 1920x1080 | 2542 KB | [View](anime/shinkai-weathering-with-you.png) |
 | `shinkai-meteor-shower` | **Meteor Shower Encounter** | `anime` | 1960x1080 | 136 KB | [View](anime/shinkai-meteor-shower.jpg) |
@@ -45,7 +52,7 @@ SnapyLane downloads or streams these wallpapers on-demand via the Remote Asset C
 ```
 https://raw.githubusercontent.com/snapywm/wallpapers/main/{category}/{filename}
 ```
-Or cache them locally into `%LOCALAPPDATA%\SnapyLane\wallpapers\`.
+Or caches them locally into `%LOCALAPPDATA%\SnapyLane\wallpapers\`.
 
 ## 📜 Credits & License
 Curated from open community Hyprland collections, Studio Ghibli, Makoto Shinkai films, Firewatch by Campo Santo, and open unixporn aesthetics. Wallpapers remain copyright of their respective artists/studios and are curated for personal desktop customization.

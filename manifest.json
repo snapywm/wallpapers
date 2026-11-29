@@ -2,7 +2,7 @@
   "version": "1.0.0",
   "name": "snapywm-aesthetic-wallpapers",
   "description": "Curated collection of Hyprland aesthetic wallpapers for SnapyLane",
-  "total_count": 26,
+  "total_count": 27,
   "categories": [
     "anime",
     "cyberpunk",
@@ -12,6 +12,19 @@
     "pixel"
   ],
   "items": [
+    {
+      "id": "snapy-default-hypr",
+      "title": "Snapy Hyprland Anime (Default)",
+      "category": "anime",
+      "is_default": true,
+      "path": "anime/snapy-default-hypr.jpg",
+      "width": 2048,
+      "height": 1152,
+      "format": "JPEG",
+      "size_bytes": 261089,
+      "sha256": "11af99afee9b6be38e2e561948ee5dc317c5773984178d0d58de30f3b8efa592",
+      "cdn_url": "https://raw.githubusercontent.com/snapywm/wallpapers/main/anime/snapy-default-hypr.jpg"
+    },
     {
       "id": "shinkai-your-name",
       "title": "Your Name (Kimi no Na wa)",
@@ -324,5 +337,6 @@
       "sha256": "a2cc1a0d315022365da503c66080a99c73458d4d09bc37df1cdb641b8cdca746",
       "cdn_url": "https://raw.githubusercontent.com/snapywm/wallpapers/main/pixel/pixel-earth-orbit.png"
     }
-  ]
+  ],
+  "default_id": "snapy-default-hypr"
 }
